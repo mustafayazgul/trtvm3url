@@ -1,13 +1,14 @@
 #EXTM3U
 # Türkiye Ulusal TV Kanalları - Canlı Yayın Listesi
-# Oluşturulma tarihi: 2026-08-04
+# Oluşturulma tarihi: 2026-08-04 (son kontrol: 2026-12-13)
 # Her bağlantı tek tek test edilmiş ve şu anda çalıştığı doğrulanmıştır.
 # NOT: Show TV ve CNN Türk yayınları imzalı (token'lı) URL kullanır; bu tür
 # bağlantılar zaman zaman değişebilir/yenilenmesi gerekebilir.
 # NOT: ARB Güneş TV, üçüncü taraf bir yayın altyapısı (canlitv.fun) üzerinden
 # test edilmiştir (kanalın kendi resmi karasal/uydu yayınının ücretsiz web
 # yeniden yayınıdır).
-# NOT: Sözcü TV (yalnızca YouTube) ve CNBC-e (süreli imzalı link) evdeki
+# NOT: Sözcü TV, Tele1, KRT, TGRT Belgesel (YouTube), CNBC-e, NOW TV, ATV ve
+# Dream Türk (süreli imzalı link) evdeki
 # yayın sunucusuna (tv.mustafayazgulu.com, Cloudflare Tunnel) gider; sunucu
 # her seferinde güncel adrese yönlendirir. Sunucu kapalıyken veya ev ağı
 # dışından açılmaz.
@@ -16,7 +17,7 @@
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-id="ATV.tr" tvg-logo="" group-title="Genel",ATV
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+https://tv.mustafayazgulu.com/atv.m3u8
 
 #EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="" group-title="Genel",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
@@ -31,10 +32,13 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41
 https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=8myfx6vmcdzj&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
 
 #EXTINF:-1 tvg-id="NOWTV.tr" tvg-logo="" group-title="Genel",NOW TV
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+https://tv.mustafayazgulu.com/nowtv.m3u8
 
 #EXTINF:-1 tvg-id="TV8.tr" tvg-logo="" group-title="Genel",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+
+#EXTINF:-1 tvg-id="TV4.tr" tvg-logo="" group-title="Genel",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 
 #EXTINF:-1 tvg-id="NTV.tr" tvg-logo="" group-title="Haber",NTV
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
@@ -48,6 +52,9 @@ https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="" group-title="Haber",Bloomberg HT
 https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
 
+#EXTINF:-1 tvg-id="Ekoturk.tr" tvg-logo="" group-title="Haber",Ekotürk
+https://cdn.ekoturk.net/hls/master.m3u8
+
 #EXTINF:-1 tvg-id="CNBCe.tr" tvg-logo="" group-title="Haber",CNBC-e
 https://tv.mustafayazgulu.com/cnbce.m3u8
 
@@ -60,11 +67,17 @@ https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 #EXTINF:-1 tvg-id="SozcuTV.tr" tvg-logo="" group-title="Haber",Sözcü TV
 https://tv.mustafayazgulu.com/sozcu.m3u8
 
+#EXTINF:-1 tvg-id="Tele1.tr" tvg-logo="" group-title="Haber",Tele1
+https://tv.mustafayazgulu.com/tele1.m3u8
+
+#EXTINF:-1 tvg-id="KRT.tr" tvg-logo="" group-title="Haber",KRT
+https://tv.mustafayazgulu.com/krt.m3u8
+
 #EXTINF:-1 tvg-id="24TV.tr" tvg-logo="" group-title="Haber",24 TV
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 
 #EXTINF:-1 tvg-id="360TV.tr" tvg-logo="" group-title="Haber",360 TV
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="" group-title="Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
@@ -87,8 +100,14 @@ https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-logo="" group-title="TRT",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 
+#EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-logo="" group-title="Belgesel",TGRT Belgesel
+https://tv.mustafayazgulu.com/tgrtbelgesel.m3u8
+
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-logo="" group-title="TRT",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-logo="" group-title="Müzik",Dream Türk
+https://tv.mustafayazgulu.com/dreamturk.m3u8
 
 #EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-logo="" group-title="TRT",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
